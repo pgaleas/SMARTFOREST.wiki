@@ -11,7 +11,13 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 - Idle
 
 <table>
+<thead>
+<th>col1</th><th>col2</th>
+</thead>
 <tr>
-<td> hola</td><td>jaja</td>
+<td>Hardware Interrupts(HWI)</td><td>jaja</td>
+</tr>
+<tr>
+<td>Software Interrupts(HWI)</td><td>jaja</td>
 </tr>
 </table>
