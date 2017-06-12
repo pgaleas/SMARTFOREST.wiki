@@ -38,6 +38,6 @@ Son quienes deciden que hilo se debe ejecutar y cuando.
 - Task bloqueado: Un task esta bloqueado si esta esperando por un recurso y no esta consumiendo cpu. Ej: Task_sleep(), Semaphore_pend().
 - Bare-metal: Apliacion que no usa RTOS.
 
-## Algunos mecanismos de comunicación
-- Semaphore: Permite el manejo de recursos. Un task se puede bloquear con sem_wait() hasta que un recurso esta disponible y un sem_post() se ha hecho.
+## Mecanismos de comunicación
+- Semaphore: Permite el manejo de recursos. Un task se puede bloquear con sem_wait() hasta que un recurso esta disponible y un sem_post() se ha hecho. Puede usarse para sincronización entre diferentes Tasks y para mutua exclusión.
 - Message Queue: Son usados para enviar o recibir mensajes de cualquier tamaño entre dos tasks.
