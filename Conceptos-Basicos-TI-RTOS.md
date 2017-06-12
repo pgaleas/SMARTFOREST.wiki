@@ -9,3 +9,9 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 - Software Interrupts(HWI)
 - Task
 - Idle
+
+<table>
+<tr>
+<td> hola</td><td>jaja</td>
+</tr>
+</table>
