@@ -12,3 +12,8 @@
 
 Para un RTOS es más valioso que tan rápido o que tan predecible este responde que la cantidad de trabajo que puede realizar en un tiempo dado.
 
+## Tipos de hilos
+* Interrupt Service Routine(ISR): Iniciado por interrupciones por hardware. Todas las ISR pertenecen al mismo stack.
+* Task: A diferencia de las ISR, es un hilo de larga vida. Es un hilo que se puede bloquear mientras espera por un evento. Cada Task tiene su propio stack.
+* Idle: Es el hilo de menor prioridad. Solo se ejecuta cuando ningún otro hilo lo hace.
+
