@@ -17,8 +17,12 @@ Para un RTOS es más valioso que tan rápido o que tan predecible este responde 
 * Task: A diferencia de las ISR, es un hilo de larga vida. Es un hilo que se puede bloquear mientras espera por un evento. Cada Task tiene su propio stack.
 * Idle: Es el hilo de menor prioridad. Solo se ejecuta cuando ningún otro hilo lo hace.
 
+## Schedulers
+Son quienes deciden que hilo se debe ejecutar y cuando.
+- Preemptive Scheduler: Corre el hilo hasta que este finaliza, un hilo de mayor prioridad requiere correrse o el hilo se rinde esperando por recursos.
+- Time-slice Scheduling: Garantiza que cada hilo tendrá un espacio para ejecutarse.
+
 ## Otros terminos:
 - Thread-safe: Pieza de codigo que manipula estructuras de datos compartidas, tal que garantiza acceso correcto por multiples hilos al mismo tiempo.
 - Task bloqueado: Un task esta bloqueado si esta esperando por un recurso y no esta consumiendo cpu. Ej: Task_sleep(), Semaphore_pend().
 - Bare-metal: Apliacion que no usa RTOS.
-![](http://imgur.com/a/BiSI6)
