@@ -12,6 +12,17 @@
 
 Para un RTOS es más valioso que tan rápido o que tan predecible este responde que la cantidad de trabajo que puede realizar en un tiempo dado.
 
+### Componentes
+- Scheduler: preemptive scheduler.
+- Mecanismos de comunicacion: Semaphores, Message Queues, Queues, etc.
+- Critical Region Mechanisms: Mutexes, Gates, Locs, etc.
+- Timing services: Clocks, Timers, etc.
+- Power Management: Es parte del RTOS, pues este sabe el estado del dispositivo.
+- Memory Management: Memoria de pila variable, memoria de pila ajustada, etc.
+- Peripheral Drivers: UART, SPI, I2C, etc.
+- File System: FatFS, etc.
+- Device Management: Exception Handling, Boot, etc.
+
 ## Tipos de hilos
 * Interrupt Service Routine(ISR): Iniciado por interrupciones por hardware. Todas las ISR pertenecen al mismo stack.
 * Task: A diferencia de las ISR, es un hilo de larga vida. Es un hilo que se puede bloquear mientras espera por un evento. Cada Task tiene su propio stack.
@@ -26,3 +37,7 @@ Son quienes deciden que hilo se debe ejecutar y cuando.
 - Thread-safe: Pieza de codigo que manipula estructuras de datos compartidas, tal que garantiza acceso correcto por multiples hilos al mismo tiempo.
 - Task bloqueado: Un task esta bloqueado si esta esperando por un recurso y no esta consumiendo cpu. Ej: Task_sleep(), Semaphore_pend().
 - Bare-metal: Apliacion que no usa RTOS.
+
+## Algunos mecanismos de comunicación
+- Semaphore: Permite el manejo de recursos. Un task se puede bloquear con sem_wait() hasta que un recurso esta disponible y un sem_post() se ha hecho.
+- Message Queue: Son usados para enviar o recibir mensajes de cualquier tamaño entre dos tasks.
