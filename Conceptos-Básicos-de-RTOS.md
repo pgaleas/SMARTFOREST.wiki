@@ -41,3 +41,5 @@ Son quienes deciden que hilo se debe ejecutar y cuando.
 ## Mecanismos de comunicación
 - Semaphore: Permite el manejo de recursos. Un task se puede bloquear con sem_wait() hasta que un recurso esta disponible y un sem_post() se ha hecho. Puede usarse para sincronización entre diferentes Tasks y para mutua exclusión.
 - Message Queue: Son usados para enviar o recibir mensajes de cualquier tamaño entre dos tasks.
+
+>Se ha omitido acerca del POSIX entre otras cosas, debido a que no es de interes actualmente.
