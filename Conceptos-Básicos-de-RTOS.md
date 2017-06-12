@@ -21,4 +21,5 @@ Para un RTOS es más valioso que tan rápido o que tan predecible este responde 
 - Thread-safe: Pieza de codigo que manipula estructuras de datos compartidas, tal que garantiza acceso correcto por multiples hilos al mismo tiempo.
 - Task bloqueado: Un task esta bloqueado si esta esperando por un recurso y no esta consumiendo cpu. Ej: Task_sleep(), Semaphore_pend().
 - Bare-metal: Apliacion que no usa RTOS.
+
 ![](http://dev.ti.com/tirex/content/simplelink_academy_cc13x0sdk_1_12_01_16/modules/rtos_concepts/resources/bare_metal_vs_rtos.png)
