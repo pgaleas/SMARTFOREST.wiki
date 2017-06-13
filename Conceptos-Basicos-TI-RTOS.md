@@ -17,12 +17,17 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 <th>Descripcion</th>
 </thead>
 <tr>
-<td>1</td>
+<td>Mas alta</td>
 <td>Hardware Interrupts(HWI)</td>
 <td>Disparado por un evento de hardware. No pueden ser bloqueadas. Pueden ser desplazadas por otra hwi de mayor prioridad.
- Todas las HWI comparten el mismo stack</td>
+ Todas las HWI comparten el mismo stack. La aplicación puede designar que una interrupción sea zero-latency. Es decir que el scheduler no interactue con esa interrupción, teniendo como contraparte que no pueden llamar a las api del scheduler del kernel.</td>
 </tr>
 <tr>
-<td>Software Interrupts(HWI)</td><td>jaja</td>
+<td>Alta</td>
+<td>Software Interrupts(SWI)</td>
+<td>Iniciadas por software. Comparte el mismo stack que las HWI.</td>
+</tr>
+<tr>
+<td>
 </tr>
 </table>
