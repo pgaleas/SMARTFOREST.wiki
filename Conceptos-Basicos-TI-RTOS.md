@@ -28,6 +28,13 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 <td>Iniciadas por software. Comparte el mismo stack que las HWI.</td>
 </tr>
 <tr>
-<td>
+<td>Baja</td>
+<td>Task</td>
+<td>Tiene su propio stack. Debido a esto puede bloquearse. No existe un número limitado de task, pero si recursos limitados.
+</tr>
+<tr>
+<td>Mas baja</td>
+<td>Idle</td>
+<td>Es un task que corre a la mas baja prioridad (cero). Sirve para correr tareas en segundo plano. Es el lugar donde los dispositivos deben ser colocados en low power modes.</td>
 </tr>
 </table>
