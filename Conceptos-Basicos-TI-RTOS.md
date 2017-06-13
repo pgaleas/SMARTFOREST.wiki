@@ -12,10 +12,15 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 
 <table>
 <thead>
-<th>col1</th><th>col2</th>
+<th>Nivel de Prioridad</th>
+<th>Tipo de hilo</th>
+<th>Descripcion</th>
 </thead>
 <tr>
-<td>Hardware Interrupts(HWI)</td><td>jaja</td>
+<td>1</td>
+<td>Hardware Interrupts(HWI)</td>
+<td>Disparado por un evento de hardware. No pueden ser bloqueadas. Pueden ser desplazadas por otra hwi de mayor prioridad.
+ Todas las HWI comparten el mismo stack</td>
 </tr>
 <tr>
 <td>Software Interrupts(HWI)</td><td>jaja</td>
