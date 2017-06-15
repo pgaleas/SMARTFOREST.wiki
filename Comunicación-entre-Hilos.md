@@ -2,15 +2,15 @@ Semaphores: Objeto que permite controlar el acceso a recursos compartidos por hi
 
 Se dice que un semaphore es contador cuando maneja muchos elementos en una linked list.
 
-   Semaphore_post(semHandle);//Notifica a los Task que estan esperando por el semaforo
-   Semaphore_pend(semHandle,[option]);//Bloquea Task hasta llamada a Semaphore_post. Ej option: BIOS_WAIT_FOREVER
+    Semaphore_post(semHandle);//Notifica a los Task que estan esperando por el semaforo
+    Semaphore_pend(semHandle,[option]);//Bloquea Task hasta llamada a Semaphore_post. Ej option: BIOS_WAIT_FOREVER
 
 Mailboxes: Pasar mensajes entre hilos.
 
 Queues: Listas doblemente enlazadas.
 
-   Queue_Elem elemento;//Elemento de cola
-   Queue_put(queueHandle,(Queue_Elem *) [struct var]); //Añade un elemento a la cola
-   Queue_get(queueHandle); //Saca un elemento de la cola
+    Queue_Elem elemento;//Elemento de cola
+    Queue_put(queueHandle,(Queue_Elem *) [struct var]); //Añade un elemento a la cola
+    Queue_get(queueHandle); //Saca un elemento de la cola
 
 Events: Habilita la sincronización entre hilos a través de eventos.
