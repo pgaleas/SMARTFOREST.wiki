@@ -39,5 +39,12 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 </tr>
 </table>
 
+    //Hardware Interrupts
     Hwi_disable(); // Deshabilita interrupciones por hardware
     Hwi_restore(); // Habilita interrupciones por hardware
+    //Task
+    Task_sleep(milisegundos);//Bloquea el hilo por determinada cantidad de tiempo
+
+### Servicios de Timing
+- Timer: Permite la administración de timers por hardware.
+- Clock: TI-RTOS utiliza un 
