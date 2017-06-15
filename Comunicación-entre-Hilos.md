@@ -9,7 +9,7 @@ Se dice que un semaphore es contador cuando maneja muchos elementos en una linke
 
 - Queues: Listas doblemente enlazadas.
 
-    Queue_Elem elemento;//Elemento de cola
+    Queue_Elem elemento;//Elemento de cola. Tiene metodos de next y prev.
     Queue_put(queueHandle,(Queue_Elem *) [struct var]); //Añade un elemento a la cola
     Queue_get(queueHandle); //Remueve un elemento de la cola
 
