@@ -38,3 +38,6 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 <td>Es un task que corre a la mas baja prioridad (cero). Sirve para correr tareas en segundo plano. Es el lugar donde los dispositivos deben ser colocados en low power modes.</td>
 </tr>
 </table>
+
+    Hwi_disable(); // Deshabilita interrupciones por hardware
+    Hwi_restore(); // Habilita interrupciones por hardware
