@@ -7,11 +7,11 @@ Se dice que un semaphore es contador cuando maneja muchos elementos en una linke
 
 - Mailboxes: Pasar mensajes entre hilos. Puede ser usado en Hwi, Swi o Task, debido a que se designan los timeouts.
 
-    Mailbox_MbxElem elem;//Elemento de mailbox
-    MsgObj obj;
-    mbxHandle = Mailbox_create(sizeof(MsgObj),NUMMSG,NULL,Error_IGNORE); //Crea un mailbox   
-    Mailbox_post(mbxHandle,&msg,BIOS_NO_WAIT);
-    Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER);
+     Mailbox_MbxElem elem;//Elemento de mailbox
+     MsgObj obj;
+     mbxHandle = Mailbox_create(sizeof(MsgObj),NUMMSG,NULL,Error_IGNORE); //Crea un mailbox   
+     Mailbox_post(mbxHandle,&msg,BIOS_NO_WAIT);
+     Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER);
 
 - Queues: Listas doblemente enlazadas.
 
