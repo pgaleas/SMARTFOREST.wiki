@@ -50,39 +50,41 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 - Clock: TI-RTOS por defecto utiliza un timer para manejar servicios como por ejemplo "Task_sleep(milisegundos)". Las aplicaciones pueden insertar funciones en este modulo para que sean llamadas con la frecuencia que uno pida. Pueden ser llamadas una sola vez o de manera periódica.
 - Seconds: Acceso front-end al RTC(timer) del dispositivo.
 
+### Manejadores de memoria
+
 <table class="table table-striped table-bordered">
 <thead>
 <tr>
 <th>Heap</th>
-<th>Description</th>
-<th>Reason to use</th>
+<th>Descripción</th>
+<th>Razones para usarse</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>HeapMem</td>
-<td>Variable size allocation</td>
-<td>Very flexible</td>
+<td>Asignación de memoria variable</td>
+<td>Muy flexible</td>
 </tr>
 <tr>
 <td>HeapBuf</td>
-<td>Fixed size allocation</td>
-<td>Fast and deterministic</td>
+<td>Asignación de memoria fija</td>
+<td>Rápido y determinístico</td>
 </tr>
 <tr>
 <td>HeapMultiBuf</td>
-<td>Multiple fixed size allocation</td>
-<td>Fast and deterministic</td>
+<td>Asignación de memoria fija multiple</td>
+<td>Rápido y determinístico</td>
 </tr>
 <tr>
 <td>HeapMin</td>
-<td>Variable size, growth only</td>
-<td>Fast and deterministic (but cannot call free)</td>
+<td>Tamaño variable, solo incremental</td>
+<td>Rápido y deterministico. Imposible llamar función free</td>
 </tr>
 <tr>
 <td>HeapTrack</td>
-<td>Stacking diagnostic heap</td>
-<td>Helps find memory leaks, corruption, etc.</td>
+<td>Apilamiento de diagnostico del heap</td>
+<td>Ayuda a encontrar fugas de memoria, corrupciones, etc.</td>
 </tr>
 </tbody>
 </table>
