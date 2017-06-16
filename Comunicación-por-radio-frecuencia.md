@@ -15,6 +15,20 @@ Los comandos de radio operación son mucho más complejos. Soportan varios trigg
 
 > Api: [drive]:\ti\simplelink_cc13x0_sdk_x_x_x_x\docs\tidrivers\tidriversAPIs.html
 
+### Modos de operación en Radio Frecuencia
+- Modo por defecto, a 50 kbps usando modulación FSK.
+- Modo de largo alcance, 625 bps, esquema de espectro extendido.
+- Modo de alta velocidad, 4Mbps.
+
+### Formato de paquetes
+
+Debido a que el RF core provee un motor de paquetes flexible, es posible realizar las siguientes operaciones.
+
+- Ajustar tamaño y contenido a "preamble" y "syncword".
+- Paquetes con tamaño fijo o variable, a través del campo length.
+- Aplicar filtro por dirección a los paquetes (con el campo addres, seguido del campo length).
+- Configurar chequeo CRC.
+
 <table class="table table-striped table-bordered">
 <thead>
 <tr>
