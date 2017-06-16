@@ -105,6 +105,32 @@ El archivo .csfg es un archivo JavaScript, que puede ser editado como archivo de
 
 ### RTOS Object Viewer(ROV)
 
+Permite observar el estado del kernel.
+
+- Permite observar tasks, su prioridad y su stack usage.
+- Información relevante para manejo de excepciones.
+- "Bios->Scan for errors" Es una manera fácil y rápida de determinar si RTOS esta en un mal estado( data corrupta, pila estropeada, etc...) 
+- No sobrecarga el dispositivo. Lee memoria vía emulación.
+
 Acción: Tools->RTOS Object Viewer(ROV)
 
 > Para que aparezca el menu Tools en la barra de CCS es necesario entrar en modo debug antes.
+
+### RTOS Object Viewer (Versión Beta)
+
+Acción: Tools->Runtime Object Viewer (beta)
+Alias: ROV2
+
+- Se puede obtener toda la información ya dispuesta por ROV..
+- Incluye soporte de gráficas.
+- Se puede guardar la sesion como un dashboard, así la próxima vez que importes ese dashboard tendrás tu vista personalizada.
+- Los ejemplos de Ti-RTOS traen un dashboard llamado overview.rov.json.
+- Para cargar un dashboard, simplemente se debe apretar el boton "import a dashboard".
+
+### System Analyzer
+
+Permite observar de manera visual los siguientes elementos.
+
+- Gráfico de ejecución.
+- Carga de CPU.
+- Tiempos ave/max/min de ejecución para segmentos de código. Esto se logra mediante grabaciones de logging en el objetivo.
