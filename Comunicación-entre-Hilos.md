@@ -14,6 +14,7 @@ Mailboxes: Pasar mensajes entre hilos. Puede ser usado en Hwi, Swi o Task, debid
      Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER); //Espera un mensaje hasta que este llegue.
 
 Queues: Listas doblemente enlazadas.
+
     typedef struct MyMsg{
        Queue_elem elem:
        int cmd;
