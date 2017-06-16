@@ -91,4 +91,6 @@ Ti-RTOS ofrece una amplia variedad de manejadores de memoria. En la tabla siguie
 </tbody>
 </table>
 
-> - Trabaja por debajo de funciones como Memory_alloc(), Memory_free(), malloc() y free()
+> - Trabaja por debajo de funciones como Memory_alloc(), Memory_free(), malloc() y free().
+> - TI-RTOS crea un system heap por defecto. Este es usado al pasar NULL para el IHeapHandle en las funciones Memory_alloc() y Memory_free(). Además, es usado en las funciones malloc() y free().
+> - El system heap  por default es del tipo heapMem y su tamaño es controlado por la configuración escrita en los linker command files.
