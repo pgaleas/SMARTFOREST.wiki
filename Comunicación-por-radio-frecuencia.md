@@ -15,3 +15,33 @@ Los comandos de radio operación son mucho más complejos. Soportan varios trigg
 
 > Api: [drive]:\ti\simplelink_cc13x0_sdk_x_x_x_x\docs\tidrivers\tidriversAPIs.html
 
+<table class="table table-striped table-bordered">
+<thead>
+<tr>
+<th>&nbsp;</th>
+<th>Preamble</th>
+<th>Sync word</th>
+<th>Length</th>
+<th>Payload</th>
+<th>CRC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Size</td>
+<td>4 bytes</td>
+<td>4 bytes</td>
+<td>1 byte</td>
+<td>N bytes</td>
+<td>2 bytes</td>
+</tr>
+<tr>
+<td>Content</td>
+<td>0x55555555</td>
+<td>0x930b51de</td>
+<td>125 byte</td>
+<td>Application specific</td>
+<td>0xXXYY</td>
+</tr>
+</tbody>
+</table>
