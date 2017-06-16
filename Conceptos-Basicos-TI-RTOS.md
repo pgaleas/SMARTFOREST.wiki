@@ -42,7 +42,15 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
     //Hardware Interrupts
     Hwi_disable(); // Deshabilita interrupciones por hardware
     Hwi_restore(); // Habilita interrupciones por hardware
+      
     //Task
+    Task_Params workTaskParams;
+    Task_Params_init(&workTaskParams);
+    workTaskParams.stackSize = STACKSIZE;
+    workTaskParams.priority = 2;
+    workTaskParams.stack = &workTaskStack;
+
+    Task_construct(&workTask, workTaskFunc, &workTaskParams, NULL);
     Task_sleep(ticks);//Bloquea el hilo por determinada cantidad de ticks
 
 ### Servicios de Timing
