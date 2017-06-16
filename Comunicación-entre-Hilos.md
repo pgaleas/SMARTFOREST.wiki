@@ -9,9 +9,9 @@ Mailboxes: Pasar mensajes entre hilos. Puede ser usado en Hwi, Swi o Task, debid
 
      Mailbox_MbxElem elem;//Elemento de mailbox
      MsgObj obj;
-     mbxHandle = Mailbox_create(sizeof(MsgObj),NUMMSG,NULL,Error_IGNORE); //Crea un mailbox   
-     Mailbox_post(mbxHandle,&msg,BIOS_NO_WAIT);
-     Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER);
+     mbxHandle = Mailbox_create(sizeof(MsgObj),NUMMSG,NULL,Error_IGNORE); //Crea un mailbox.
+     Mailbox_post(mbxHandle,&msg,BIOS_NO_WAIT); //Postea un mensaje notificando a quienes esten esperando.
+     Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER); //Espera un mensaje hasta que este llegue.
 
 Queues: Listas doblemente enlazadas.
 
