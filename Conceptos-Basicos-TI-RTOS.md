@@ -53,6 +53,7 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
       }
     }
     Task_Params workTaskParams;
+    static uint8_t workTaskStack[STACKSIZE];
 
     int main(void){
       //...
