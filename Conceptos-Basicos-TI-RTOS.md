@@ -52,6 +52,8 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 
 ### Manejadores de memoria
 
+Ti-RTOS ofrece una amplia variedad de manejadores de memoria. En la tabla siguiente, se muestran los principales manejadores.
+
 <table class="table table-striped table-bordered">
 <thead>
 <tr>
@@ -88,3 +90,5 @@ Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad
 </tr>
 </tbody>
 </table>
+
+> - Trabaja por debajo de funciones como Memory_alloc(), Memory_free(), malloc() y free()
