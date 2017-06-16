@@ -14,9 +14,13 @@ Mailboxes: Pasar mensajes entre hilos. Puede ser usado en Hwi, Swi o Task, debid
      Mailbox_pend(mbxHandle,&msg,BIOS_WAIT_FOREVER); //Espera un mensaje hasta que este llegue.
 
 Queues: Listas doblemente enlazadas.
-
+    typedef struct MyMsg{
+       Queue_elem elem:
+       int cmd;
+    }
+    MyMsg * msg_send = (MyMsg*)malloc(sizeof(MyMsg));
     Queue_Elem elemento;//Elemento de cola. Tiene metodos de next y prev.
-    Queue_put(queueHandle,(Queue_Elem *) [struct var]); //Añade un elemento a la cola
-    Queue_get(queueHandle); //Remueve un elemento de la cola
+    Queue_put(queueHandle,(Queue_Elem *) msg_send); //Añade un elemento a la cola
+    MyMsg *msg_ret = (MyMsg*)Queue_get(queueHandle); //Remueve un elemento de la cola
 
 Events: Habilita la sincronización entre hilos a través de eventos.
