@@ -94,3 +94,17 @@ Ti-RTOS ofrece una amplia variedad de manejadores de memoria. En la tabla siguie
 > - Trabaja por debajo de funciones como Memory_alloc(), Memory_free(), malloc() y free().
 > - TI-RTOS crea un system heap por defecto. Este es usado al pasar NULL para el IHeapHandle en las funciones Memory_alloc() y Memory_free(). Además, es usado en las funciones malloc() y free().
 > - El system heap  por default es del tipo heapMem y su tamaño es controlado por la configuración escrita en los linker command files.
+> - Una aplicación puede tener mas de un heap.
+> - Es común utilizar una heapMem como system heap y una heapBuf para bloques de tamaño fijo, incrementando la velocidad de asignación de memoria y de liberación de esta, sin fragmentaciones externas.
+
+## Configuración TI-RTOS
+
+El archivo .csfg es un archivo JavaScript, que puede ser editado como archivo de texto, el cual genera las librerias y objetos kernel. Este puede ser incluido en el proyecto o direccionado.
+
+## Debugging
+
+### RTOS Object Viewer(ROV)
+
+Acción: Tools->RTOS Object Viewer(ROV)
+
+> Para que aparezca el menu Tools en la barra de CCS es necesario entrar en modo debug antes.
