@@ -15,7 +15,7 @@ Los comandos de radio operación son mucho más complejos. Soportan varios trigg
 
 > Api: [drive]:\ti\simplelink_cc13x0_sdk_x_x_x_x\docs\tidrivers\tidriversAPIs.html
 
-### Modos de operación en Radio Frecuencia
+### Modos de operación en Radio Frecuencia (PHY)
 - Modo por defecto, a 50 kbps usando modulación FSK.
 - Modo de largo alcance, 625 bps, esquema de espectro extendido.
 - Modo de alta velocidad, 4Mbps.
