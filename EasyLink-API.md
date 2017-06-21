@@ -32,6 +32,10 @@ Es una capa de abstracción sobre el driver RF que provee el kernel de TI RTOS, 
 - Puede ejecutarse de manera inmediata o programada(scheduled).
 - Esta API no puede añadir mensajes a una queue, asi que llamar otra api mientras ocurre la operacion Async retornará un error EasyLink_Status_Busy_Error.
 
-### Estructura del Frame de datos
+## Estructura del Frame de datos
+
+Esta API implementa un header básico para transmitir y recibir datos. Este header soporta direccionamiento para una topologia estrella o punto a punto con ack's.
 
 <table><thead><th>Length (1B)</th><th>Address([1-64b])</th><th>Payload</th></thead></table>
+
+## 
