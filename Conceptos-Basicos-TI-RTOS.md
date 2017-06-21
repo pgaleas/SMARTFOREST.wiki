@@ -1,5 +1,5 @@
 ## Kernel de TI-RTOS
-Se encuentra alojado en la ROM, sin embargo tambien utiliza una pequeña parte de la memoria flash y/o RAM.
+Se encuentra alojado en la ROM, sin embargo tambien utiliza una pequeña parte de la memoria flash y/o RAM. Es parte fundamental del sistema operativo, y el principal responsable de dar acceso al hardware y la gestión de recursos. Por otro lado, también debe encargarse de decidir que tarea debe ejecutarse y en que momento.
 
 ### Scheduler
 Es la funcion principal del kernel. Se asegura de que el hilo de mayor prioridad este corriendo. El Scheduler es del tipo preemptive.
