@@ -43,70 +43,70 @@ Esta API implementa un header básico para transmitir y recibir datos. Este head
 <table class="table table-striped table-bordered">
 <thead>
 <tr>
-<th>Generic API function</th>
-<th>Description</th>
+<th>Funciones API</th>
+<th>Descripción</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>EasyLink_init()</td>
-<td>Inits and opens the RF driver</td>
+<td>Inicializa y abre el driver</td>
 </tr>
 <tr>
 <td>EasyLink_transmit()</td>
-<td>Blocking transmit</td>
+<td>Transmite mientras bloquea</td>
 </tr>
 <tr>
 <td>EasyLink_transmitAsync()</td>
-<td>Nonblocking transmit</td>
+<td>Transmite sin bloquear</td>
 </tr>
 <tr>
 <td>EasyLink_receive()</td>
-<td>Blocking receive</td>
+<td>Recibe mientras bloquea</td>
 </tr>
 <tr>
 <td>EasyLink_receiveAsync()</td>
-<td>Non-blocking receive</td>
+<td>Recibe sin bloquear</td>
 </tr>
 <tr>
 <td>EasyLink_abort()</td>
-<td>Aborts a non-blocking call</td>
+<td>Aborta una llamada que no bloquea</td>
 </tr>
 <tr>
 <td>EasyLink_GetIeeeAddr()</td>
-<td>Gets the IEEE address</td>
+<td>Obtiene la dirección IEEE</td>
 </tr>
 <tr>
 <td>EasyLink_EnableRxAddrFilter()</td>
-<td>Enables/disables RX filtering on the address</td>
+<td>Habilita/Deshabilita el filtrado por Address en RX</td>
 </tr>
 <tr>
 <td>EasyLink_SetFreq()</td>
-<td>Sets the frequency</td>
+<td>Configura la frecuencia</td>
 </tr>
 <tr>
 <td>EasyLink_GetFreq()</td>
-<td>Gets the frequency</td>
+<td>Obtiene la frecuencia</td>
 </tr>
 <tr>
 <td>EasyLink_SetRfPwr()</td>
-<td>Sets the TX power</td>
+<td>Configura la ganancia de TX</td>
 </tr>
 <tr>
 <td>EasyLink_GetRfPwr()</td>
-<td>Gets the TX power</td>
+<td>Obtiene la ganancia de TX</td>
 </tr>
 <tr>
 <td>EasyLink_getAbsTime()</td>
-<td>Gets the absolute radio time</td>
+<td>Obtiene el tiempo absoluto de la radio</td>
 </tr>
 <tr>
 <td>EasyLink_setCtrl()</td>
-<td>Sets advanced configuration options</td>
+<td>Realiza configuraciones avanzadas</td>
 </tr>
 <tr>
 <td>EasyLink_getCtrl()</td>
-<td>Gets advanced configuration options</td>
+<td>Obtiene las configuraciones avanzadas</td>
 </tr>
 </tbody>
 </table>
